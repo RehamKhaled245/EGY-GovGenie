@@ -1,0 +1,28 @@
+# ── Secrets — NEVER commit these ──────────────────────
+.env
+*.env
+
+# ── Python ────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# ── Data — too large / sensitive for Git ──────────────
+data/raw/regulations/*
+data/raw/procedures/*
+data/processed/chunks/*
+data/processed/vector_db/*
+data/processed/ds_outputs/*
+!data/**/.gitkeep
+
+# ── Jupyter ───────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── OS ────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
